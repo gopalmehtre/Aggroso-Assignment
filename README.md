@@ -130,7 +130,7 @@ Steps must be 2–4 unique values from:
 
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|
-| `PORT` | No | `5000` | Backend server port |
+| `PORT` | No | `8000` | Backend server port |
 | `MONGODB_URI` | Yes | — | MongoDB connection string |
 | `GEMINI_API_KEY` | Yes | — | Google Gemini API key |
 | `VITE_API_URL` | No | `http://localhost:8000` | Backend URL for the frontend |
